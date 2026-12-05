@@ -2,10 +2,12 @@
 # Les lignes qui commencent par # sont ignorées. Enregistrez le fichier en UTF-8.
 # Pour ne rien afficher, laissez le fichier sans aucune ligne de message.
 
-FORMATION HABILITATION ELEC : LUNDI MARDI PROCHAINS ! JORIS YOAN MATHIEU DAMIEN
-
-!!!!!!! RENCONTRE COMMERICAL KHALYGE MARDI : DES QUESTIONS ? c MAINTENANT
-METEO : IL FAIT FROID ! ON S'ECHAUFFE !
+FORMATION HABILITATION ELEC : LUNDI 14 MARDI 15 DECEMBRE; JORIS YOAN MATHIEU DAMIEN
+::::::::::::::::::::::::::
+!!!!!!! RENCONTRE COMMERCIAL KHALYGE MARDI : DES QUESTIONS ? c MAINTENANT
+::::::::::::::::::::::::
+METEO : IL FAIT TRES FROID ! ON S'ECHAUFFE !
+:::::::::::::::::::::::
 BESAFE : MERCI DE VALIDER VOS HABILITATIONS (suite mise à jour logiciel )
 *******************************************************************
 le CSE vous offre 200E et le jeu de NOEL démarre le 1er Décembre .
