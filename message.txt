@@ -2,11 +2,9 @@
 # Les lignes qui commencent par # sont ignorées. Enregistrez le fichier en UTF-8.
 # Pour ne rien afficher, laissez le fichier sans aucune ligne de message.
 ******************************************************
-INVENTAIRE : BIENVENUE ANTOINE DE KPMG !
-*******************************************************
-METEO : IL FAIT FROID ! ON S'ECHAUFFE !
+INVENTAIRE : TOUT CLEAN SUR ALES !! MERCI AUX EQUIPES !
 *******************************************************
 BESAFE : MERCI DE VALIDER VOS HABILITATIONS (suite mise à jour logiciel )
 *******************************************************************
 SITE FERME LE 31 DECEMBRE POUR TOUS ! : information à transmettre Livraisons / Réceptions 
-INVENTAIRE A PARTIR DU 21 DECEMBRE 
+JANVIER : ON MANGE LA GALETTE ! 
